@@ -58,7 +58,7 @@ Iniciativa de soluciones tecnológicas que combina desarrollo y comercializació
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=leolosso38&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=leolosso38&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=leolosso38&layout=compact&hide_border=true&theme=transparent)
 
