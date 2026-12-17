@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hola, soy Leonardo
+#  soy Leonardo
 
 ### Software Developer · .NET · Vue · PostgreSQL
 
@@ -28,6 +28,13 @@ Sistema de gestión empresarial (ERP) orientado a centralizar la operación de p
 - Gestión de ventas, compras, stock, clientes y proveedores.
 - Facturación electrónica e integración con ARCA.
 - Desarrollo de APIs, interfaz web y persistencia de datos.
+- 
+### TurnoEasy — Gestión de turnos
+
+-Solución de software orientada a la gestión y administración de turnos.
+-Aplicación web desarrollada con Next.js.
+-Desarrollo de interfaces modernas y funcionales.
+-Enfoque en simplificar la organización de turnos y la atención.
 
 ### NEXO Software
 
@@ -45,6 +52,7 @@ Iniciativa de soluciones tecnológicas que combina desarrollo y comercializació
 
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
