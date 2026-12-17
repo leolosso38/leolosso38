@@ -28,13 +28,13 @@ Sistema de gestión empresarial (ERP) orientado a centralizar la operación de p
 - Gestión de ventas, compras, stock, clientes y proveedores.
 - Facturación electrónica e integración con ARCA.
 - Desarrollo de APIs, interfaz web y persistencia de datos.
-- 
+
 ### TurnoEasy — Gestión de turnos
 
--Solución de software orientada a la gestión y administración de turnos.
--Aplicación web desarrollada con Next.js.
--Desarrollo de interfaces modernas y funcionales.
--Enfoque en simplificar la organización de turnos y la atención.
+- Solución de software orientada a la gestión y administración de turnos.
+- Aplicación web desarrollada con Next.js.
+- Desarrollo de interfaces modernas y funcionales.
+- Enfoque en simplificar la organización de turnos y la atención.
 
 ### NEXO Software
 
