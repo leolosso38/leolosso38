@@ -21,14 +21,16 @@ Actualmente trabajo en proyectos propios vinculados al software de gestión empr
 
 ## 🧩 Proyectos
 
-### [Admin360](https://github.com/leolosso38)
-Sistema de gestión empresarial (ERP) en desarrollo, orientado a centralizar la operación de pequeñas y medianas empresas.
+### Admin360
+
+Sistema de gestión empresarial (ERP) orientado a centralizar la operación de pequeñas y medianas empresas.
 
 - Gestión de ventas, compras, stock, clientes y proveedores.
 - Facturación electrónica e integración con ARCA.
 - Desarrollo de APIs, interfaz web y persistencia de datos.
 
 ### NEXO Software
+
 Iniciativa de soluciones tecnológicas que combina desarrollo y comercialización de software con servicios informáticos, mantenimiento y asistencia técnica.
 
 ## 🛠️ Tecnologías y herramientas
@@ -53,16 +55,6 @@ Iniciativa de soluciones tecnológicas que combina desarrollo y comercializació
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-
-## 📊 GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=leolosso38&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=leolosso38&layout=compact&hide_border=true&theme=transparent)
-
-</div>
 
 ---
 
